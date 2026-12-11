@@ -67,7 +67,7 @@
 ## ⚡ Быстрые действия
 
 <div align="center">
-  <a href="https://github.com"><img src="https://shields.io👨‍💻_Автор_проекта-1D63ED?style=for-the-badge" alt="Автор" height="36"></a>
+  <a href="https://github.com/hapez0130"><img src="https://shields.io👨‍💻_Автор_проекта-1D63ED?style=for-the-badge" alt="Автор" height="36"></a>
   &nbsp;
   <a href="https://github.com"><img src="https://shields.io📥_Скачать_ZIP-1D63ED?style=for-the-badge" alt="Скачать" height="36"></a>
   &nbsp;
