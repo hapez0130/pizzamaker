@@ -5,9 +5,9 @@ from pizzabuilder.input_utils import read_choice
 
 def show_main_menu() -> None:
     print()
-    print("========= Пицца Мэйкер =========")
-    print("1. Я клиент — собрать блюдо и заказать")
-    print("2. Я администратор — панель управления")
+    print("========= ПАПА ДЖОНС =========")
+    print("1. Собрать блюдо и заказать")
+    print("2. Панель управления")
     print("0. Выход из программы")
 
 def main() -> None:
