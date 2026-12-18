@@ -143,4 +143,4 @@ pizzamaker/
 * GitHub: @hapez0130(https://github.com/hapez0130)
 
 * **[Ваше ФИО]** — [Группа / Класс], [Учебное заведение]
-* GitHub: [@ваш-username](https://github.com)
+* GitHub: [@ваш-username](https://github.c
